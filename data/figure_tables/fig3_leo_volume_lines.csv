@@ -1,0 +1,7 @@
+loading_ratio_rho,ground_first_LF500_leo_volume_Mb,ground_first_LF1000_leo_volume_Mb,ground_first_LLc1000_leo_volume_Mb,satellite_first_LF500_leo_volume_Mb,satellite_first_LF1000_leo_volume_Mb,satellite_first_LLc1000_leo_volume_Mb,satellite_first_mean_of_3cells_leo_volume_Mb,satellite_first_spread_max_minus_min_Mb
+0.0,1216.26,1213.95,288.47,1231.31,1234.74,1184.32,1216.79,50.42
+0.1,1107.18,1128.87,181.93,1167.16,1171.91,1163.34,1167.47,8.57
+0.25,902.98,924.66,48.37,1163.34,1163.34,1163.34,1163.34,0.0
+0.5,562.64,584.32,0.0,1163.34,1163.34,1163.34,1163.34,0.0
+0.75,222.29,243.98,0.0,1163.34,1163.34,1163.34,1163.34,0.0
+1.0,0.0,0.0,0.0,1163.34,1163.34,1163.34,1163.34,0.0

@@ -1,0 +1,6 @@
+display_order,cell_id,cell_label,n_flights,leo_rate_leo_permitted_cruise_mean_Mbps,leo_rate_leo_permitted_cruise_min_flight_Mbps,leo_rate_leo_permitted_cruise_max_flight_Mbps,cellular_rate_cruise_incl_zero_mean_Mbps,cellular_rate_cruise_pos_only_mean_Mbps,n_flights_with_pos_cellular_steps,cellular_rate_pos_share_frac,leo_permitted_share_of_cruise_frac
+1,LF_sp500,LF500,20,16.713,15.5951,18.3366,0.0183,0.311,20,0.0581,0.9987
+2,LF_sp1000,LF1000,20,16.713,15.5951,18.3366,0.0625,0.103,20,0.6104,0.9987
+3,LLc_sp1000,LLc1000,20,16.713,15.5951,18.3366,1.006,1.3958,20,0.7237,0.9987
+4,LL_sp500,LL500,20,16.713,15.5951,18.3366,6.797,7.0122,20,0.9692,0.9987
+5,LL_sp1000,LL1000,20,16.713,15.5951,18.3366,13.0174,13.0174,20,1.0,0.9987

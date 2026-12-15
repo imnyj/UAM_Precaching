@@ -1,0 +1,62 @@
+item,value,unit,basis,in_manuscript,status,note
+cellular.carrier_frequency,2.0,GHz,"simulator input, no source cited in the article",yes,,
+cellular.bandwidth,20,MHz,"simulator input, no source cited in the article",yes,,
+cellular.tx_power,49,dBm,"simulator input, no source cited in the article",yes,,"Transmit power, not EIRP."
+cellular.antenna_downtilt,10,deg below horizon,cited source: TR36777,yes,,"Zenith angle 100 deg, i.e. 10 deg below the horizon."
+cellular.antenna_array,"8 elements, 0.8 wavelength spacing, 8 dBi element",,"simulator input, no source cited in the article",no,,Vertical array pattern.
+cellular.site_height,25,m,"simulator input, no source cited in the article",yes,,
+cellular.site_spacing,500; 1000,m,"simulator input, no source cited in the article",yes,,"Hexagonal layout, three sectors per site."
+cellular.propagation_model,TR 36.777 UMa-AV,,cited source: TR36777,partial,,The article cites the source without naming the model.
+cellular.background_user_density,"207.85 (LF); 0 (LL, LLc)",users/km2,cited source: TR36777,yes,,LL and LLc have no background users; the aircraft share is applied to the cellular rate instead.
+cellular.background_users_per_sector_LF,15 (500 m); 60 (1000 m),users,derived from simulator inputs,yes,,"Equals 207.85 users/km2 x hexagonal site area / 3 sectors (converted, not counted in a run)."
+cellular.interference_load_factor,1.0 (LF); 0.8 (LLc); 0.2 (LL),,"simulator input, no source cited in the article",yes,,The same factor is used for the radio-link-monitoring interference.
+cellular.aircraft_share_of_cell_rate,"1.0 (LF); 0.2 (LLc1000); 0.8 (LL500, LL1000)",,"simulator input, no source cited in the article",yes,,Factor applied to the assigned cellular rate in the lightly loaded scenarios (1 - load). LF uses the proportional-fair allocation result as is.
+rsu.spacing,3000,m,"simulator input, no source cited in the article",yes,,One RSU per road intersection.
+rsu.radio,"ITS-G5, 5.9 GHz, 10 MHz",,"simulator input, no source cited in the article",yes,,
+rsu.tx_power_eirp,33,dBm EIRP,"simulator input, no source cited in the article",yes,,
+rsu.antenna_height,10,m,"simulator input, no source cited in the article",yes,,
+rsu.background_vehicle_density,100,vehicles/km,"simulator input, no source cited in the article",no,,Urban 60 km/h condition.
+rsu.background_vehicles_per_rsu,140,vehicles,derived from simulator inputs,no,,"Equals the road length within the 350 m ground service radius x 100 vehicles/km (converted, not counted in a run)."
+rsu.interference_load_factor,0.2,,"simulator input, no source cited in the article",partial,"assumed, no standard basis",Common to the three scenarios. The article names it as an assumption without giving the value.
+leo.orbit_altitude,600,km,cited source: TR38821,yes,,
+leo.carrier_bandwidth,"20 GHz, 133.3 MHz, reuse 3",,"simulator input, no source cited in the article",no,,
+leo.min_elevation,10,deg,"simulator input, no source cited in the article",yes,,
+leo.background_users_per_beam,9,users,"simulator input, no source cited in the article",no,,
+leo.rate_model,"bandwidth x (1 - overhead) x spectral efficiency(SNR), capped at 7.4063 b/s/Hz (256QAM), overhead 0.2857, resources shared with background users by proportional fair",,"simulator input, no source cited in the article",no,,Only the structure of the formula was checked; the intermediate calculation leading to about 17 Mb/s was not reproduced.
+leo.rate_cruise_mean,16.71 (per flight 15.60~18.34),Mb/s,computed from per-step link tables,yes,,Before subtracting the C2 share; identical in the five cells.
+leo.one_way_latency,13.0~17.4 (flight means 15.3~15.8),ms,computed from per-step link tables,yes,,One way = slant range / c + 6 ms feeder + 5 ms network delay. The 5 ms network delay is the same input as for cellular.
+cellular.one_way_latency,9.00~9.01,ms,"input following general 3GPP targets (Table I, note a)",yes,,"9 ms base (4 ms radio user plane + 5 ms network delay) + propagation delay, read from the per-step link tables. The approach requirement is 10 ms or less."
+rsu.one_way_latency,20.00~20.02 (100.00~100.02 in the 100 ms condition),ms,"input taken from the service requirements of 3GPP TS 22.186 (Table I, note c)",yes,,"Base value 20 or 100 ms plus propagation delay, read from the per-step link tables. Not a measured or typical ITS-G5 value: the maximum one-way end-to-end latency that the service requirements of 3GPP TS 22.186 allow for information sharing between a vehicle and an RSU, 20 ms for platooning and 100 ms for automated driving. Results are identical at the two values; values between them were not run."
+flight.cruise_altitude,200,m,"simulator input, no source cited in the article",yes,,
+flight.n_flights,"20 (city and operation seeds 760001~760020, the same flights in all five cells)",,computed from flight tables,yes,,
+flight.duration,"740.0~1425.5 (12.3~23.8 min), median 1238.25",s,computed from flight tables,yes,,n_steps_actual x 0.5 s.
+flight.planned_duration,740.0~1429.5,s,computed from flight tables,partial,,n_steps_planned x 0.5 s. Planned length used in the denominator of the loading ratio. The article gives the longest value.
+flight.planned_cruise_speed,55 (aircraft maximum 63),m/s,"simulator input, no source cited in the article",yes,,198 km/h in the article.
+flight.planned_climb_descent_rate,5 / 2,m/s,"simulator input, no source cited in the article",yes,,18 and 7.2 km/h in the article.
+flight.phase_takeoff_climb,"45.0~69.5 (takeoff 11.0~11.5, climb 33.5~58.5)",s,computed from per-step link tables,yes,,
+flight.phase_cruise,590.0~1275.5,s,computed from per-step link tables,yes,,
+flight.phase_descent_landing,"100.5~165.5 (descent 82.5~146.0, landing 17.5~21.5)",s,computed from per-step link tables,yes,,Actual trajectory.
+flight.vertiports,6 (on a circle of radius 34.7 km),,"simulator input, no source cited in the article",no,,
+playback.bitrate,1.2,Mb/s,"simulator input, no source cited in the article",yes,,
+playback.passengers,1,,"simulator input, no source cited in the article",yes,,
+playback.segment_length,not modeled,,"simulator input, no source cited in the article",no,,Stored playback is tracked as a continuous amount in seconds.
+playback.start_threshold,1.0,s,"simulator input, no source cited in the article",yes,,Playback starts at the first step where at least 1 s is stored.
+playback.fixed_playback_horizon,60,s,"simulator input, no source cited in the article",yes,,LEO reception fills the stored playback only up to 60 s. Ground-first does not receive over LEO while loaded content remains.
+decision.link_decision_interval,0.5,s,"simulator input, no source cited in the article",yes,,
+decision.rate_max_interval,35,s,"simulator input, no source cited in the article",yes,,
+decision.switch_time_terrestrial_leo,0.1415,s,"simulator input, no source cited in the article",yes,,Reception time in the switching step is reduced from 0.5 s by this amount.
+decision.switch_time_cellular_rsu,0.099,s,"simulator input, no source cited in the article",yes,"assumed, no standard basis",Switch between cellular and RSU.
+decision.one_active_link,1,,"simulator input, no source cited in the article",yes,,One link (terrestrial or LEO) receives in each step.
+c2.reserved_rate,0.08,Mb/s,"simulator input, no source cited in the article",yes,,Subtracted from the selected link's rate in every step. The article states that it is set from the 3GPP automatic-flight mode.
+c2.max_latency_by_phase,"10 (takeoff, climb, descent, landing); 1000 (cruise)",ms,cited source: TS22125,yes,,
+rule.terrestrial_available,"Link is accessible, meets the C2 requirement (rate >= 0.08 Mb/s and the phase latency), has a positive rate after the C2 share, and leaves a positive passenger share after the switching loss; the larger passenger share of cellular and RSU is used",,rule definition,yes,,The 1.2 Mb/s bitrate is not required for availability.
+rule.leo_permitted,"Cruise phase, LEO accessible, and the cruise C2 requirement met",,rule definition,yes,,
+loading.pre_departure_window,420,s,cited source: Rimjha2021,yes,,Used only for the realized loading ratio (top band of Fig. 3) and the loading-window blocks of the base-rule runs. The loading-ratio sweep sets the loaded amount directly as rho x planned length.
+loading.rho_grid,0; 0.1; 0.25; 0.5; 0.75; 1.0,,"simulator input, no source cited in the article",yes,,
+loading.preload_definition,rho x planned number of steps x 0.5 s,s of playback,rule definition,yes,,Corresponds to Eq. (1) of the article.
+prefetch.planned_approach_length,105.0~165.5,s of playback,computed from flight tables,yes,,Planned approach steps 210~331 x 0.5 s.
+rule.approach_start,First step whose actual phase is descent or landing,,rule definition,yes,,
+cellular.sync_loss_threshold,-8,dB,"simulator input, no source cited in the article",yes,,"Cellular sync is judged on SINR at full-load interference, sampled every 0.5 s without averaging. The link gets no rate while that SINR stays below this value."
+cellular.sync_loss_time,1,s,"simulator input, no source cited in the article",yes,,"After this time below the loss threshold, the link gets no rate until the SINR is back at the recovery threshold or above."
+cellular.sync_recovery_threshold,-6,dB,"simulator input, no source cited in the article",yes,,
+cellular.sync_sampling_interval,0.5,s,"simulator input, no source cited in the article",yes,,With this rule the C2 gaps are an upper estimate.

@@ -1,0 +1,7 @@
+loading_ratio_rho,n_flight_cell_pairs,n_pairs_identical,identical_all_pairs,max_abs_diff_sat_mb,max_abs_diff_stall_arrival_s,max_abs_diff_stall_departure_s,max_abs_diff_stall_cruise_s,max_abs_diff_stall_s_per_passenger,max_abs_diff_start_delay_s,max_abs_diff_buffer_at_arrival_s,max_abs_diff_buffer_end_s,max_abs_diff_n_switch,max_abs_diff_n_pingpong,prefetch_LF_mean_leo_volume_Mb,prefetch_LF_mean_total_stall_s,set_aside_LF_mean_leo_volume_Mb,set_aside_LF_mean_total_stall_s
+0.0,100,41,0,126.6,103.552873,0.0,0.0,103.552873,0.0,105.5,52.788625,0.0,0.0,1282.69,30.918,1215.1,70.739
+0.1,100,85,0,101.708899,4.578956,56.915075,0.0,61.494032,9.0,18.9,18.9,7.0,3.0,1185.62,0.0,1176.73,6.387
+0.25,100,100,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,981.41,0.0,981.41,0.0
+0.5,100,100,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,641.07,0.0,641.07,0.0
+0.75,100,100,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,300.73,0.0,300.73,0.0
+1.0,100,100,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.25,0.0,0.25,0.0

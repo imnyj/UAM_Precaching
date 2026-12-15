@@ -1,0 +1,4 @@
+display_order,cell_id,cell_label,n_flights,rho_min_raw,rho_p25_raw,rho_median_raw,rho_p75_raw,rho_max_raw,rho_min_clipped_at_1,rho_p25_clipped_at_1,rho_median_clipped_at_1,rho_p75_clipped_at_1,rho_max_clipped_at_1,clipped_flag_max_gt_1,median_tick_drawn,n_rho_ge_1,label_text
+1,LF_sp500,LF500,20,0.2315,0.487,1.0185,1.2732,2.8786,0.2315,0.487,1.0,1.0,1.0,1,0,10,ρ ≥ 1: 10/20
+2,LF_sp1000,LF1000,20,0.0339,0.0916,0.1606,0.4336,0.5754,0.0339,0.0916,0.1606,0.4336,0.5754,0,1,0,ρ ≥ 1: 0/20
+3,LLc_sp1000,LLc1000,20,0.7371,1.5413,2.4811,5.7793,7.8326,0.7371,1.0,1.0,1.0,1.0,1,0,19,ρ ≥ 1: 19/20

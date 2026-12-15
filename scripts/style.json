@@ -1,0 +1,43 @@
+{
+  "cells": {
+    "order": [
+      "LF_sp500",
+      "LF_sp1000",
+      "LLc_sp1000",
+      "LL_sp500",
+      "LL_sp1000"
+    ],
+    "f3_cells": [
+      "LF_sp500",
+      "LF_sp1000",
+      "LLc_sp1000"
+    ],
+    "labels": {
+      "LF_sp500": "LF500",
+      "LF_sp1000": "LF1000",
+      "LLc_sp1000": "LLc1000",
+      "LL_sp500": "LL500",
+      "LL_sp1000": "LL1000"
+    }
+  },
+  "models": [
+    {
+      "order": 1,
+      "id": "ground_first",
+      "short": "Ground-first",
+      "color": "#ED7D31"
+    },
+    {
+      "order": 2,
+      "id": "satellite_first",
+      "short": "Satellite-first",
+      "color": "#0066FF"
+    },
+    {
+      "order": 3,
+      "id": "rate_max",
+      "short": "Rate-max",
+      "color": "#00CC99"
+    }
+  ]
+}

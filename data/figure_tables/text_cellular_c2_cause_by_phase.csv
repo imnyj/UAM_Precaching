@@ -1,0 +1,11 @@
+cell,phase_group,n_steps_10ms,cellular_c2_met,cellular_c2_unmet,unmet_no_rate,unmet_rate_below_c2_rate,unmet_latency_above_10ms,unmet_other
+LF_sp1000,approach,4584,2735,1849,1318,531,0,0
+LF_sp1000,departure,1979,1218,761,503,258,0,0
+LF_sp500,approach,4584,1944,2640,2640,0,0,0
+LF_sp500,departure,1979,936,1043,1043,0,0,0
+LL_sp1000,approach,4584,4584,0,0,0,0,0
+LL_sp1000,departure,1979,1979,0,0,0,0,0
+LL_sp500,approach,4584,4545,39,39,0,0,0
+LL_sp500,departure,1979,1966,13,13,0,0,0
+LLc_sp1000,approach,4584,3706,878,878,0,0,0
+LLc_sp1000,departure,1979,1699,280,280,0,0,0

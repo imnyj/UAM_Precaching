@@ -1,0 +1,6 @@
+display_order,cell_id,cell_label,n_flights,sync_share_mean_frac,sync_share_p25_frac,sync_share_p75_frac,sync_err_minus_frac,sync_err_plus_frac,supply_ge_1p2Mbps_share_mean_frac,supply_ge_1p2Mbps_share_p25_frac,supply_ge_1p2Mbps_share_p75_frac,supply_err_minus_frac,supply_err_plus_frac
+1,LF_sp500,LF500,20,0.0581,0.056,0.0681,0.0021,0.01,0.0,0.0,0.0,0.0,0.0
+2,LF_sp1000,LF1000,20,0.6104,0.5427,0.6297,0.0677,0.0194,0.0,0.0,0.0,0.0,0.0
+3,LLc_sp1000,LLc1000,20,0.7237,0.6462,0.7371,0.0775,0.0134,0.3091,0.2895,0.3104,0.0195,0.0013
+4,LL_sp500,LL500,20,0.9692,0.9571,0.9809,0.0122,0.0117,0.9645,0.9506,0.9788,0.0139,0.0143
+5,LL_sp1000,LL1000,20,1.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0
